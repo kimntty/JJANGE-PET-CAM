@@ -1,0 +1,8 @@
+{
+  "name": "PetCam: 반려견 모니터링 홈캠",
+  "description": "WebRTC 기반의 실시간 반려견 모니터링 및 화상 공유 서비스",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
